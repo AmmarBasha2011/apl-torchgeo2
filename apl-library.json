@@ -1,0 +1,18 @@
+{
+  "name": "torchgeo2",
+  "version": "1.0.0",
+  "title": "مكتبة torchgeo2 للغة APL",
+  "description": "تعلم الآلة على الرسوم البيانية. كلمات عربية للغة APL تلف حزمة torch_geometric.",
+  "entry": "torchgeo2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "torch-geometric"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "torchgeo2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-torchgeo2"
+}
