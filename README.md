@@ -24,7 +24,7 @@ pip install torch_geometric
 
 ## الكلمات اللي بتضيفها
 
-**3105 عنصراً عربياً** (الدوال: 2990، الثوابت: 115).
+**3102 عنصراً عربياً** (الدوال: 2987، الثوابت: 115).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -33,7 +33,6 @@ pip install torch_geometric
 | `هندسي_تورش_إعداد_ستور_إعداد_ستور` | `torch_geometric.config_store.ConfigStore` | دالة |
 | `هندسي_تورش_إعداد_ستور_إعداد_ستور_ستور` | `torch_geometric.config_store.ConfigStore.store` | دالة |
 | `هندسي_تورش_إعداد_ستور_إعداد_ستور_ينستانك` | `torch_geometric.config_store.ConfigStore.instance` | دالة |
-| `هندسي_تورش_إعداد_ستور_إعداد_نود` | `torch_geometric.config_store.ConfigNode` | دالة |
 | `هندسي_تورش_إعداد_ستور_إلى_داتاكلاس` | `torch_geometric.config_store.to_dataclass` | دالة |
 | `هندسي_تورش_إعداد_ستور_امسح_إعداد_ستور` | `torch_geometric.config_store.clear_config_store` | دالة |
 | `هندسي_تورش_إعداد_ستور_ترانسفورم` | `torch_geometric.config_store.Transform` | دالة |
@@ -42,12 +41,10 @@ pip install torch_geometric
 | `هندسي_تورش_إعداد_ستور_داتاسيت` | `torch_geometric.config_store.Dataset` | دالة |
 | `هندسي_تورش_إعداد_ستور_داتاكلاس_فروم_كلاس` | `torch_geometric.config_store.dataclass_from_class` | دالة |
 | `هندسي_تورش_إعداد_ستور_ريجيستير` | `torch_geometric.config_store.register` | دالة |
-| `هندسي_تورش_إعداد_ستور_سينجليتون` | `torch_geometric.config_store.Singleton` | دالة |
 | `هندسي_تورش_إعداد_ستور_طبّق_انوتاتيون` | `torch_geometric.config_store.map_annotation` | دالة |
 | `هندسي_تورش_إعداد_ستور_فيل_إعداد_ستور` | `torch_geometric.config_store.fill_config_store` | دالة |
 | `هندسي_تورش_إعداد_ستور_كلاس_فروم_داتاكلاس` | `torch_geometric.config_store.class_from_dataclass` | دالة |
 | `هندسي_تورش_إعداد_ستور_موديل` | `torch_geometric.config_store.Model` | دالة |
-| `هندسي_تورش_إعداد_ستور_ميتاداتا` | `torch_geometric.config_store.Metadata` | دالة |
 | `هندسي_تورش_إعداد_ستور_وبتيميزير` | `torch_geometric.config_store.Optimizer` | دالة |
 | `هندسي_تورش_إعداد_ميكسين_إعداد_ميكسين` | `torch_geometric.config_mixin.ConfigMixin` | دالة |
 | `هندسي_تورش_إعداد_ميكسين_إعداد_ميكسين_إعداد` | `torch_geometric.config_mixin.ConfigMixin.config` | دالة |
