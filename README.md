@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة torchgeo2 للغة APL
 
 تعلم الآلة على الرسوم البيانية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torch_geometric`.
